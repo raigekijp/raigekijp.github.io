@@ -124,6 +124,22 @@ footer{max-width:1240px;margin:auto;padding:14px 16px 38px;color:var(--sub);font
 @media(max-width:860px){.layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"main" "right"}.leftbar{display:none}.hero{flex-direction:column;align-items:stretch;padding:22px 18px}.heroimg{width:100%}.menugrid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.tagline{display:none}.headersearch{display:none}.brand{font-size:18px}.globalinner{flex-wrap:nowrap}.globalinner a{flex:1;text-align:center;padding:10px 2px;font-size:11px;border-left:none}.globalinner a:last-child{border-right:none}.tabnav{grid-template-columns:repeat(4,1fr)}.tabnav a{border-top:1px solid var(--line)}.salegrid{grid-template-columns:repeat(2,1fr)}section.info,.salepanel{padding:16px 14px}.bandhead{margin:-16px -14px 12px}.bannerhead{margin:-16px -14px 12px}table{font-size:13px}td,th{padding:8px}td.price,th.price{white-space:normal}}
 @media(max-width:420px){.grid,.linkgrid{grid-template-columns:1fr}.salegrid{grid-template-columns:1fr 1fr}.headersearch input{padding:8px 10px}}
+@media(max-width:768px){
+.cheattbl{border:none;border-radius:0;overflow:visible;margin:14px 0 2px}
+.cheattbl table,.cheattbl tbody{display:block}
+.cheattbl tr:first-child{display:none}
+.cheattbl tr{display:block;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:12px}
+.cheattbl td{display:block;border-top:none;padding:2px 0;overflow-wrap:normal;word-break:normal;font-size:14.5px;line-height:1.7}
+.cheattbl td::before{display:block;font-size:11.5px;font-weight:700;color:var(--sub);letter-spacing:.04em;margin-top:9px}
+.cheattbl td:nth-child(1){display:inline-block;width:fit-content;background:var(--yellow);color:#3a2f00;font-weight:700;font-size:11.5px;line-height:1.6;border-radius:6px;padding:2px 9px}
+.cheattbl td:nth-child(1)::before{content:none}
+.cheattbl td:nth-child(2){font-size:16.5px;font-weight:800;line-height:1.5}
+.cheattbl td:nth-child(2)::before{content:"チート名";margin-top:10px}
+.cheattbl td:nth-child(3)::before{content:"効果"}
+.cheattbl td:nth-child(4)::before{content:"コード"}
+.cheattbl td:nth-child(5)::before{content:"解放条件"}
+.cheattbl code{display:inline-block;white-space:nowrap;overflow-wrap:normal;font-size:16px;letter-spacing:2px;padding:5px 12px;border-radius:8px;margin-top:2px}
+}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LPLTB5B9XJ"></script>
 <script>
@@ -451,7 +467,7 @@ footer{max-width:1240px;margin:auto;padding:14px 16px 38px;color:var(--sub);font
 <p>コードはすべて十字キーの方向入力だけなので、PS5とXboxで共通。入力の前に、必ず普段のセーブとは別スロットに手動セーブを残すこと。</p>
 <div class="callout"><p><b>覚え方のコツ：</b>乗り物出現の21種はすべて「← ↑ → ↓ ←」で始まり、最後の3入力で車種が決まる。画面フィルターの16種はすべて「↓ ↓ ↑ → → ↑ ← ←」で始まり、最後の2入力で種類が決まる。時間・天気の3種はすべて「↓ → ↑ ↓ → ↑」で始まる。</p></div>
 <h3 class="sub">チート一覧（抜粋）</h3>
-<div class="tbl"><table>
+<div class="tbl cheattbl"><table>
 <tr><th>分類</th><th>チート名</th><th>効果</th><th>コード</th><th>解放条件</th></tr>
 <tr data-search="250000 お金 チート"><td>プレイヤー</td><td>$250,000</td><td>$250,000を即座に入手</td><td><code>↑ → ↓ ← ↑ ← ↓ →</code></td><td>ストーリークリア（※IGNは「盗品の売却で$250,000稼ぐ」と報告し食い違いあり）</td></tr>
 <tr data-search="Drunk 酔っ払い"><td>プレイヤー</td><td>Drunk（酔っ払い）</td><td>自分とパートナーが酔う</td><td><code>↑ ← → ↑ ↑ ← → ↑ ← →</code></td><td>お酒に合計$2,500使う</td></tr>
